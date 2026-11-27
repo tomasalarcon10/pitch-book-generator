@@ -1,0 +1,6215 @@
+{
+ "NVDA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "INTC": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "TSM": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "005930.KS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "000660.KS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "ASML": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "MSFT": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "ORCL": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "IBM": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "PLTR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "street": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "SAP": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "TCS.NS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "V": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "MA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "GOOGL": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "META": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "AMZN": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "NFLX": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "SPOT": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "0700.HK": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "BABA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "PDD": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "MELI": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "AAPL": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "SONY": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "TSLA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "street": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "TM": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "RACE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "ITX.MC": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "MC.PA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "DIS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B13",
+    "Comps!B15"
+   ],
+   "ev_sales": [
+    "Comps!C13",
+    "Comps!C15"
+   ],
+   "pe": [
+    "Comps!D13",
+    "Comps!D15"
+   ],
+   "fwd_pe": [
+    "Comps!E13",
+    "Comps!E15"
+   ],
+   "pb": [
+    "Comps!F13",
+    "Comps!F15"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "PFE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "AZN": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "NVS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "NVO": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "KO": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "OR.PA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B11",
+    "Comps!B13"
+   ],
+   "ev_sales": [
+    "Comps!C11",
+    "Comps!C13"
+   ],
+   "pe": [
+    "Comps!D11",
+    "Comps!D13"
+   ],
+   "fwd_pe": [
+    "Comps!E11",
+    "Comps!E13"
+   ],
+   "pb": [
+    "Comps!F11",
+    "Comps!F13"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "XOM": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "CVX": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "PBR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "EC": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "SHEL": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "TTE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "BP": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "2222.SR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "0857.HK": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "RELIANCE.NS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "BHP": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "VALE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "2010.SR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "ev_sales": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pe": [
+    "Comps!D16",
+    "Comps!D18"
+   ],
+   "fwd_pe": [
+    "Comps!E16",
+    "Comps!E18"
+   ],
+   "pb": [
+    "Comps!F16",
+    "Comps!F18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "GE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "SIE.DE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "AIR.PA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "AMX": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "7010.SR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "EAND.AE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "comps_ev_ebitda": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  }
+ },
+ "2082.SR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "EMAAR.AE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_ebitda": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pe": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ],
+   "street": [
+    "'Football field'!E11",
+    "'Football field'!F11",
+    "'Football field'!G11"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "IHC.AE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "comps_ev_ebitda": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_ev_sales": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "prec_ev_ebitda": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_ev_revenue": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ]
+  },
+  "comps": {
+   "ev_ebitda": [
+    "Comps!B14",
+    "Comps!B16"
+   ],
+   "ev_sales": [
+    "Comps!C14",
+    "Comps!C16"
+   ],
+   "pe": [
+    "Comps!D14",
+    "Comps!D16"
+   ],
+   "fwd_pe": [
+    "Comps!E14",
+    "Comps!E16"
+   ],
+   "pb": [
+    "Comps!F14",
+    "Comps!F16"
+   ]
+  }
+ },
+ "AXP": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "NU": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "GS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "MS": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "BRK-A": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "ALV.DE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "9984.T": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_pb": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "prec_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "street": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B12",
+    "Comps!B14"
+   ],
+   "fwd_pe": [
+    "Comps!C12",
+    "Comps!C14"
+   ],
+   "pb": [
+    "Comps!D12",
+    "Comps!D14"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "JPM": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "C": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "WFC": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "BAC": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "CIB": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "AVAL": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "HSBC": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "SAN": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "BBVA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "1180.SR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "EMIRATESNBD.AE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "FAB.AE": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "comps_pe": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_pb": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "prec_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pe": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "street": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  }
+ },
+ "QNBK.QA": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "1120.SR": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "MUFG": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "1398.HK": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "D05.SI": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "CBA.AX": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ },
+ "HDB": {
+  "summary": {
+   "Base value": "Summary!B4",
+   "DCF base-case upside": "Summary!B5",
+   "Comps upside": "Summary!B6",
+   "Expectations gap": "Summary!B7",
+   "House upside": "Summary!B8",
+   "House value": "Summary!B9",
+   "House rating": "Summary!B10"
+  },
+  "football": {
+   "dcf": [
+    "'Football field'!E4",
+    "'Football field'!F4",
+    "'Football field'!G4"
+   ],
+   "comps_pe": [
+    "'Football field'!E5",
+    "'Football field'!F5",
+    "'Football field'!G5"
+   ],
+   "comps_fwd_pe": [
+    "'Football field'!E6",
+    "'Football field'!F6",
+    "'Football field'!G6"
+   ],
+   "comps_pb": [
+    "'Football field'!E7",
+    "'Football field'!F7",
+    "'Football field'!G7"
+   ],
+   "prec_pb": [
+    "'Football field'!E8",
+    "'Football field'!F8",
+    "'Football field'!G8"
+   ],
+   "prec_pe": [
+    "'Football field'!E9",
+    "'Football field'!F9",
+    "'Football field'!G9"
+   ],
+   "street": [
+    "'Football field'!E10",
+    "'Football field'!F10",
+    "'Football field'!G10"
+   ]
+  },
+  "comps": {
+   "pe": [
+    "Comps!B16",
+    "Comps!B18"
+   ],
+   "fwd_pe": [
+    "Comps!C16",
+    "Comps!C18"
+   ],
+   "pb": [
+    "Comps!D16",
+    "Comps!D18"
+   ]
+  },
+  "dcf": {
+   "base_cell": "'DCF grid'!F18"
+  }
+ }
+}

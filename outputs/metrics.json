@@ -1,0 +1,2200 @@
+{
+ "as_of": {
+  "market": "2026-11-14",
+  "consensus": "2026-11-21"
+ },
+ "featured": "AAPL",
+ "summary": {
+  "companies": 85,
+  "decks": 85,
+  "slides": 762,
+  "valuation_ranges": 640,
+  "house_ratings": {
+   "Hold": 29,
+   "Sell": 40,
+   "Buy": 16
+  },
+  "no_dcf": [
+   "EAND.AE",
+   "IHC.AE",
+   "FAB.AE"
+  ],
+  "narrative_source": "cache (Claude, development session); modes: cache, api, template"
+ },
+ "companies": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "peer_group": "Semiconductors",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 151.15,
+   "house_rating": "Hold",
+   "house_upside": -0.3222023770720721,
+   "house_value": 102.44911070555631,
+   "house_range": [
+    82.47375014834712,
+    122.42447126276546
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.6391663910023155,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 82.47 to USD 122.42 (-45% to -19% versus today); blended upside -32%, rating Hold (high confidence).",
+    "Trades at 19.4x EV/EBITDA against a peer median of 15.5x (5 peers in Semiconductors).",
+    "Street: 62 analysts, consensus Buy, average target +64% versus the current price; our view is more bearish.",
+    "The price implies 27.0% a year of growth, against 78.6% expected by analysts.",
+    "Industry (Semiconductor, US-listed peers): quality, priced for it, score 39/100."
+   ]
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "peer_group": "Semiconductors",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 94.04,
+   "house_rating": "Sell",
+   "house_upside": -0.5262547807889463,
+   "house_value": 44.55100041460749,
+   "house_range": [
+    0.0,
+    89.10200082921499
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.25170140365801763,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 0.00 to USD 89.10 (-100% to -5% versus today); blended upside -53%, rating Sell (medium confidence).",
+    "Trades at 16.4x EV/EBITDA against a peer median of 15.5x (5 peers in Semiconductors).",
+    "Street: 47 analysts, consensus Buy, average target +25% versus the current price; our view is more bearish.",
+    "Industry (Semiconductor, US-listed peers): quality, priced for it, score 39/100."
+   ]
+  },
+  {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "peer_group": "Semiconductors",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 398.73,
+   "house_rating": "Hold",
+   "house_upside": -0.4469136871369552,
+   "house_value": 220.53210552788184,
+   "house_range": [
+    198.18444057315597,
+    242.8797704826078
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.4713966844732025,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 198.18 to USD 242.88 (-50% to -39% versus today); blended upside -45%, rating Hold (high confidence).",
+    "Trades at 15.5x EV/EBITDA against a peer median of 16.4x (5 peers in Semiconductors).",
+    "Street: 21 analysts, consensus Strong Buy, average target +47% versus the current price; our view is more bearish.",
+    "The price implies 29.3% a year of growth, against 42.1% expected by analysts.",
+    "Industry (Semiconductor, US-listed peers): quality, priced for it, score 39/100."
+   ]
+  },
+  {
+   "ticker": "005930.KS",
+   "name": "Samsung Electronics",
+   "peer_group": "Semiconductors",
+   "currency": "KRW",
+   "unit": "per share",
+   "base_value": 250500.0,
+   "house_rating": "Buy",
+   "house_upside": 1.3931029875684695,
+   "house_value": 599472.2983859016,
+   "house_range": [
+    113552.40500823894,
+    1085392.1917635642
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.9118003992015968,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range KRW 113,552 to KRW 1,085,392 (-55% to +333% versus today); blended upside +139%, rating Buy (low confidence).",
+    "Trades at 3.8x EV/EBITDA against a peer median of 16.4x (5 peers in Semiconductors).",
+    "Street: 36 analysts, consensus Strong Buy, average target +91% versus the current price; our view is agree.",
+    "The price implies 24.9% a year of growth, against 74.6% expected by analysts.",
+    "Industry (Semiconductor, US-listed peers): quality, priced for it, score 39/100."
+   ]
+  },
+  {
+   "ticker": "000660.KS",
+   "name": "SK Hynix",
+   "peer_group": "Semiconductors",
+   "currency": "KRW",
+   "unit": "per share",
+   "base_value": 1132000.0,
+   "house_rating": "Buy",
+   "house_upside": 1.6785206946021995,
+   "house_value": 3032085.4262896897,
+   "house_range": [
+    857178.1636276771,
+    5206992.688951704
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 1.7620494699646643,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range KRW 857,178 to KRW 5,206,993 (-24% to +360% versus today); blended upside +168%, rating Buy (low confidence).",
+    "Trades at 3.6x EV/EBITDA against a peer median of 16.4x (5 peers in Semiconductors).",
+    "Street: 41 analysts, consensus Strong Buy, average target +176% versus the current price; our view is agree.",
+    "The price implies 20.3% a year of growth, against 145.0% expected by analysts.",
+    "Industry (Semiconductor, US-listed peers): quality, priced for it, score 39/100."
+   ]
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "peer_group": "Semiconductors",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 1495.16,
+   "house_rating": "Sell",
+   "house_upside": -0.5973548212506865,
+   "house_value": 602.0189654588236,
+   "house_range": [
+    483.98454612999825,
+    720.053384787649
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.41389550282244025,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 483.98 to USD 720.05 (-68% to -52% versus today); blended upside -60%, rating Sell (high confidence).",
+    "Trades at 30.0x EV/EBITDA against a peer median of 15.5x (5 peers in Semiconductors).",
+    "Street: 41 analysts, consensus Strong Buy, average target +41% versus the current price; our view is more bearish.",
+    "The price implies 33.9% a year of growth, against 32.5% expected by analysts.",
+    "Industry (Semiconductor Equip, US-listed peers): quality, priced for it, score 40/100."
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 523.88,
+   "house_rating": "Sell",
+   "house_upside": -0.24866552792358543,
+   "house_value": 393.60910323139206,
+   "house_range": [
+    278.22209618329754,
+    508.99611027948663
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.21424753760403137,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 278.22 to USD 509.00 (-47% to -3% versus today); blended upside -25%, rating Sell (high confidence).",
+    "Trades at 19.2x EV/EBITDA against a peer median of 18.9x (7 peers in Software, IT services & payment networks).",
+    "Street: 58 analysts, consensus Strong Buy, average target +21% versus the current price; our view is more bearish.",
+    "The price implies 23.0% a year of growth, against 19.9% expected by analysts.",
+    "Industry (Software (System & Application), US-listed peers): quality, priced for it, score 49/100."
+   ]
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 116.1,
+   "house_rating": "Hold",
+   "house_upside": 0.009027352511018105,
+   "house_value": 117.14807562652919,
+   "house_range": [
+    31.224375820383347,
+    203.07177543267503
+   ],
+   "street_rating": "Buy",
+   "street_upside": 1.030749354005168,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 31.22 to USD 203.07 (-73% to +75% versus today); blended upside +1%, rating Hold (low confidence).",
+    "Trades at 14.3x EV/EBITDA against a peer median of 19.5x (7 peers in Software, IT services & payment networks).",
+    "Street: 42 analysts, consensus Buy, average target +103% versus the current price; our view is more bearish.",
+    "The price implies 21.6% a year of growth, against 39.9% expected by analysts.",
+    "Industry (Software (System & Application), US-listed peers): quality, priced for it, score 49/100."
+   ]
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 257.81,
+   "house_rating": "Sell",
+   "house_upside": -0.20325743794145162,
+   "house_value": 205.40819992431437,
+   "house_range": [
+    67.64395791596203,
+    343.1724419326667
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.005779449982545426,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 67.64 to USD 343.17 (-74% to +33% versus today); blended upside -20%, rating Sell (low confidence).",
+    "Trades at 18.0x EV/EBITDA against a peer median of 19.5x (7 peers in Software, IT services & payment networks).",
+    "Street: 25 analysts, consensus Buy, average target +1% versus the current price; our view is more bearish.",
+    "The price implies 21.2% a year of growth, against 4.1% expected by analysts.",
+    "Industry (Computer Services, US-listed peers): quality, priced for it, score 64/100."
+   ]
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 160.38,
+   "house_rating": "Sell",
+   "house_upside": -0.8456824189977994,
+   "house_value": 24.749453641132934,
+   "house_range": [
+    9.830381830496027,
+    39.66852545176984
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.38577129317870074,
+   "methods": 6,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 9.83 to USD 39.67 (-94% to -75% versus today); blended upside -85%, rating Sell (high confidence).",
+    "Street: 33 analysts, consensus Buy, average target +39% versus the current price; our view is more bearish.",
+    "Industry (Software (System & Application), US-listed peers): quality, priced for it, score 49/100."
+   ]
+  },
+  {
+   "ticker": "SAP",
+   "name": "SAP",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 238.15,
+   "house_rating": "Sell",
+   "house_upside": -0.35671361858680917,
+   "house_value": 153.1986517335514,
+   "house_range": [
+    80.22056772717382,
+    226.17673573992897
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.1792147806004618,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 80.22 to USD 226.18 (-66% to -5% versus today); blended upside -36%, rating Sell (medium confidence).",
+    "Trades at 19.7x EV/EBITDA against a peer median of 18.6x (7 peers in Software, IT services & payment networks).",
+    "Street: 16 analysts, consensus Buy, average target +18% versus the current price; our view is more bearish.",
+    "The price implies 27.4% a year of growth, against 11.0% expected by analysts.",
+    "Industry (Software (System & Application), US-listed peers): quality, priced for it, score 49/100."
+   ]
+  },
+  {
+   "ticker": "TCS.NS",
+   "name": "Tata Consultancy Services",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "INR",
+   "unit": "per share",
+   "base_value": 2210.4,
+   "house_rating": "Hold",
+   "house_upside": 0.1465522040201543,
+   "house_value": 2534.3389917661493,
+   "house_range": [
+    1409.7428213647377,
+    3658.9351621675605
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.11744480636988786,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range INR 1,410 to INR 3,659 (-36% to +66% versus today); blended upside +15%, rating Hold (low confidence).",
+    "Trades at 11.6x EV/EBITDA against a peer median of 19.5x (7 peers in Software, IT services & payment networks).",
+    "Street: 41 analysts, consensus Buy, average target +12% versus the current price; our view is more bearish.",
+    "The price implies 13.5% a year of growth, against 7.2% expected by analysts.",
+    "Industry (Computer Services, US-listed peers): quality, priced for it, score 64/100."
+   ]
+  },
+  {
+   "ticker": "V",
+   "name": "Visa",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 425.76,
+   "house_rating": "Sell",
+   "house_upside": -0.3712145981246652,
+   "house_value": 267.71167270244257,
+   "house_range": [
+    229.7045916586337,
+    305.7187537462514
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.054725667042465176,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 229.70 to USD 305.72 (-46% to -28% versus today); blended upside -37%, rating Sell (high confidence).",
+    "Trades at 25.5x EV/EBITDA against a peer median of 18.6x (7 peers in Software, IT services & payment networks).",
+    "Street: 40 analysts, consensus Buy, average target +5% versus the current price; our view is more bearish.",
+    "The price implies 19.1% a year of growth, against 11.1% expected by analysts.",
+    "Industry (Financial Svcs. (Non-bank & Insurance), US-listed peers): quality, priced for it, score 46/100."
+   ]
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard",
+   "peer_group": "Software, IT services & payment networks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 625.59,
+   "house_rating": "Sell",
+   "house_upside": -0.3211155922062689,
+   "house_value": 424.7032966716802,
+   "house_range": [
+    400.6719130964657,
+    448.7346802468948
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.1520164964273727,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 400.67 to USD 448.73 (-36% to -28% versus today); blended upside -32%, rating Sell (high confidence).",
+    "Trades at 25.6x EV/EBITDA against a peer median of 18.6x (7 peers in Software, IT services & payment networks).",
+    "Street: 40 analysts, consensus Buy, average target +15% versus the current price; our view is more bearish.",
+    "The price implies 17.8% a year of growth, against 13.3% expected by analysts.",
+    "Industry (Financial Svcs. (Non-bank & Insurance), US-listed peers): quality, priced for it, score 46/100."
+   ]
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 265.29,
+   "house_rating": "Hold",
+   "house_upside": -0.3488344963003759,
+   "house_value": 172.7476964764733,
+   "house_range": [
+    119.67534744734574,
+    225.82004550560086
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.4969655848316934,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 119.68 to USD 225.82 (-55% to -15% versus today); blended upside -35%, rating Hold (high confidence).",
+    "Trades at 19.0x EV/EBITDA against a peer median of 15.8x (8 peers in Internet platforms).",
+    "Street: 58 analysts, consensus Strong Buy, average target +50% versus the current price; our view is more bearish.",
+    "The price implies 24.4% a year of growth, against 25.8% expected by analysts.",
+    "Industry (Software (Internet), US-listed peers): expensive without returns, score 25/100."
+   ]
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 560.84,
+   "house_rating": "Hold",
+   "house_upside": -0.18531014488852088,
+   "house_value": 456.910658340722,
+   "house_range": [
+    376.6370730846738,
+    537.1842435967702
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.5124277868910918,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 376.64 to USD 537.18 (-33% to -4% versus today); blended upside -19%, rating Hold (high confidence).",
+    "Trades at 14.4x EV/EBITDA against a peer median of 16.8x (8 peers in Internet platforms).",
+    "Street: 62 analysts, consensus Strong Buy, average target +51% versus the current price; our view is more bearish.",
+    "The price implies 20.9% a year of growth, against 24.7% expected by analysts.",
+    "Industry (Software (Internet), US-listed peers): expensive without returns, score 25/100."
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 246.82,
+   "house_rating": "Sell",
+   "house_upside": -0.3529221603730246,
+   "house_value": 159.71175237673006,
+   "house_range": [
+    88.60719555859207,
+    230.81630919486807
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.3228668665424195,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 88.61 to USD 230.82 (-64% to -6% versus today); blended upside -35%, rating Sell (medium confidence).",
+    "Trades at 16.7x EV/EBITDA against a peer median of 15.9x (8 peers in Internet platforms).",
+    "Street: 62 analysts, consensus Strong Buy, average target +32% versus the current price; our view is more bearish.",
+    "The price implies 26.0% a year of growth, against 15.7% expected by analysts.",
+    "Industry (Retail (General), US-listed peers): quality, priced for it, score 50/100."
+   ]
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 62.15,
+   "house_rating": "Hold",
+   "house_upside": -0.06003082483205205,
+   "house_value": 58.419084236687965,
+   "house_range": [
+    51.89498261120507,
+    64.94318586217085
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.3637972646822205,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 51.89 to USD 64.94 (-17% to +4% versus today); blended upside -6%, rating Hold (low confidence).",
+    "Trades at 16.9x EV/EBITDA against a peer median of 15.8x (8 peers in Internet platforms).",
+    "Street: 51 analysts, consensus Buy, average target +36% versus the current price; our view is more bearish.",
+    "The price implies 12.4% a year of growth, against 11.9% expected by analysts.",
+    "Industry (Entertainment, US-listed peers): quality, priced for it, score 51/100."
+   ]
+  },
+  {
+   "ticker": "SPOT",
+   "name": "Spotify",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 612.63,
+   "house_rating": "Sell",
+   "house_upside": -0.5942904992289468,
+   "house_value": 248.5498114573703,
+   "house_range": [
+    189.97481691430184,
+    307.12480600043875
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.0434520020240603,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 189.97 to USD 307.12 (-69% to -50% versus today); blended upside -59%, rating Sell (high confidence).",
+    "Trades at 37.7x EV/EBITDA against a peer median of 15.8x (8 peers in Internet platforms).",
+    "Street: 41 analysts, consensus Buy, average target +4% versus the current price; our view is more bearish.",
+    "The price implies 33.2% a year of growth, against 14.2% expected by analysts.",
+    "Industry (Software (Entertainment), US-listed peers): quality, priced for it, score 55/100."
+   ]
+  },
+  {
+   "ticker": "0700.HK",
+   "name": "Tencent",
+   "peer_group": "Internet platforms",
+   "currency": "HKD",
+   "unit": "per share",
+   "base_value": 344.0,
+   "house_rating": "Buy",
+   "house_upside": 0.38518293107674295,
+   "house_value": 476.50292829039955,
+   "house_range": [
+    377.8282392317175,
+    575.1776173490816
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.7695058139534885,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range HKD 377.83 to HKD 575.18 (+10% to +67% versus today); blended upside +39%, rating Buy (medium confidence).",
+    "Trades at 10.0x EV/EBITDA against a peer median of 16.8x (8 peers in Internet platforms).",
+    "Street: 42 analysts, consensus Strong Buy, average target +77% versus the current price; our view is agree.",
+    "The price implies 8.2% a year of growth, against 9.6% expected by analysts.",
+    "Industry (Software (Internet), US-listed peers): expensive without returns, score 25/100."
+   ]
+  },
+  {
+   "ticker": "BABA",
+   "name": "Alibaba",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 100.25,
+   "house_rating": "Hold",
+   "house_upside": 0.11015447249473037,
+   "house_value": 111.29298586759671,
+   "house_range": [
+    79.65179838282381,
+    142.93417335236964
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.8539650872817957,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 79.65 to USD 142.93 (-21% to +43% versus today); blended upside +11%, rating Hold (low confidence).",
+    "Trades at 14.8x EV/EBITDA against a peer median of 16.8x (8 peers in Internet platforms).",
+    "Street: 41 analysts, consensus Strong Buy, average target +85% versus the current price; our view is more bearish.",
+    "The price implies 7.0% a year of growth, against 11.1% expected by analysts.",
+    "Industry (Retail (General), US-listed peers): quality, priced for it, score 50/100."
+   ]
+  },
+  {
+   "ticker": "PDD",
+   "name": "PDD Holdings",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 79.04,
+   "house_rating": "Buy",
+   "house_upside": 1.8939940653651355,
+   "house_value": 228.74129092646035,
+   "house_range": [
+    228.4576688928298,
+    229.0249129600909
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.45394736842105243,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 228.46 to USD 229.02 (+189% to +190% versus today); blended upside +189%, rating Buy (high confidence).",
+    "Trades at 3.1x EV/EBITDA against a peer median of 16.8x (8 peers in Internet platforms).",
+    "Street: 36 analysts, consensus Buy, average target +45% versus the current price; our view is agree.",
+    "Industry (Retail (General), US-listed peers): quality, priced for it, score 50/100."
+   ]
+  },
+  {
+   "ticker": "MELI",
+   "name": "MercadoLibre",
+   "peer_group": "Internet platforms",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 1355.0,
+   "house_rating": "Hold",
+   "house_upside": -0.4422134528696581,
+   "house_value": 755.8007713616133,
+   "house_range": [
+    669.0258516716707,
+    842.5756910515559
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.588929889298893,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 669.03 to USD 842.58 (-51% to -38% versus today); blended upside -44%, rating Hold (high confidence).",
+    "Trades at 21.6x EV/EBITDA against a peer median of 15.8x (8 peers in Internet platforms).",
+    "Street: 26 analysts, consensus Buy, average target +59% versus the current price; our view is more bearish.",
+    "The price implies 27.7% a year of growth, against 36.4% expected by analysts.",
+    "Industry (Retail (General), US-listed peers): quality, priced for it, score 50/100."
+   ]
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 356.27,
+   "house_rating": "Sell",
+   "house_upside": -0.6252390711683654,
+   "house_value": 133.51607611484644,
+   "house_range": [
+    112.06167906945115,
+    154.97047316024177
+   ],
+   "street_rating": "Buy",
+   "street_upside": -0.02778791366098743,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 112.06 to USD 154.97 (-69% to -57% versus today); blended upside -63%, rating Sell (high confidence).",
+    "Trades at 29.9x EV/EBITDA against a peer median of 11.9x (7 peers in Consumer brands, autos & devices).",
+    "Street: 45 analysts, consensus Buy, average target -3% versus the current price; our view is more bearish.",
+    "The price implies 28.1% a year of growth, against 9.2% expected by analysts.",
+    "Industry (Computers/Peripherals, US-listed peers): quality, priced for it, score 35/100."
+   ]
+  },
+  {
+   "ticker": "SONY",
+   "name": "Sony",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 26.08,
+   "house_rating": "Sell",
+   "house_upside": -0.15973325815755068,
+   "house_value": 21.914156627251078,
+   "house_range": [
+    14.794032117390156,
+    29.034281137112
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.13113496932515334,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 14.79 to USD 29.03 (-43% to +11% versus today); blended upside -16%, rating Sell (low confidence).",
+    "Trades at 12.0x EV/EBITDA against a peer median of 13.3x (7 peers in Consumer brands, autos & devices).",
+    "Street: 4 analysts, consensus Buy, average target +13% versus the current price; our view is more bearish.",
+    "The price implies 14.5% a year of growth, against 1.9% expected by analysts.",
+    "Industry (Electronics (Consumer & Office), US-listed peers): not enough data, score 20/100."
+   ]
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 292.02,
+   "house_rating": "Sell",
+   "house_upside": -0.8697366801814223,
+   "house_value": 38.03949465342107,
+   "house_range": [
+    16.88690365122466,
+    59.19208565561748
+   ],
+   "street_rating": "Buy",
+   "street_upside": -0.01126635161975198,
+   "methods": 5,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 16.89 to USD 59.19 (-94% to -80% versus today); blended upside -87%, rating Sell (high confidence).",
+    "Street: 33 analysts, consensus Buy, average target -1% versus the current price; our view is more bearish.",
+    "Industry (Auto & Truck, US-listed peers): expensive without returns, score 11/100."
+   ]
+  },
+  {
+   "ticker": "TM",
+   "name": "Toyota",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 198.22,
+   "house_rating": "Hold",
+   "house_upside": 0.3404858215615212,
+   "house_value": 265.7110995499247,
+   "house_range": [
+    61.265522393022195,
+    470.1566767068273
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.1809100998890123,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 61.27 to USD 470.16 (-69% to +137% versus today); blended upside +34%, rating Hold (low confidence).",
+    "Trades at 11.5x EV/EBITDA against a peer median of 13.4x (7 peers in Consumer brands, autos & devices).",
+    "Street: 4 analysts, consensus Buy, average target +18% versus the current price; our view is more bearish.",
+    "The price implies 13.6% a year of growth, against 4.9% expected by analysts.",
+    "Industry (Auto & Truck, US-listed peers): expensive without returns, score 11/100."
+   ]
+  },
+  {
+   "ticker": "RACE",
+   "name": "Ferrari",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 393.28,
+   "house_rating": "Sell",
+   "house_upside": -0.6709446131734526,
+   "house_value": 129.41090253114456,
+   "house_range": [
+    85.88857378056262,
+    172.93323128172653
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.1544955248169244,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 85.89 to USD 172.93 (-78% to -56% versus today); blended upside -67%, rating Sell (high confidence).",
+    "Trades at 27.9x EV/EBITDA against a peer median of 11.9x (7 peers in Consumer brands, autos & devices).",
+    "Street: 12 analysts, consensus Buy, average target +15% versus the current price; our view is more bearish.",
+    "The price implies 34.2% a year of growth, against 7.6% expected by analysts.",
+    "Industry (Auto & Truck, US-listed peers): expensive without returns, score 11/100."
+   ]
+  },
+  {
+   "ticker": "ITX.MC",
+   "name": "Inditex",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "EUR",
+   "unit": "per share",
+   "base_value": 57.12,
+   "house_rating": "Sell",
+   "house_upside": -0.41435168835774683,
+   "house_value": 33.4522315610055,
+   "house_range": [
+    23.66704835672742,
+    43.23741476528358
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.042366946778711556,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range EUR 23.67 to EUR 43.24 (-59% to -24% versus today); blended upside -41%, rating Sell (high confidence).",
+    "Trades at 14.9x EV/EBITDA against a peer median of 11.9x (7 peers in Consumer brands, autos & devices).",
+    "Street: 24 analysts, consensus Buy, average target +4% versus the current price; our view is more bearish.",
+    "The price implies 21.2% a year of growth, against 7.6% expected by analysts.",
+    "Industry (Retail (Special Lines), US-listed peers): quality at a discount, score 45/100."
+   ]
+  },
+  {
+   "ticker": "MC.PA",
+   "name": "LVMH",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "EUR",
+   "unit": "per share",
+   "base_value": 387.4,
+   "house_rating": "Hold",
+   "house_upside": 0.04238824623560705,
+   "house_value": 403.8212065916742,
+   "house_range": [
+    214.14636419611253,
+    593.4960489872358
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.26881775942178643,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range EUR 214.15 to EUR 593.50 (-45% to +53% versus today); blended upside +4%, rating Hold (low confidence).",
+    "Trades at 9.3x EV/EBITDA against a peer median of 13.4x (7 peers in Consumer brands, autos & devices).",
+    "Street: 27 analysts, consensus Buy, average target +27% versus the current price; our view is more bearish.",
+    "The price implies 8.1% a year of growth, against 2.0% expected by analysts.",
+    "Industry (Apparel, US-listed peers): quality at a discount, score 54/100."
+   ]
+  },
+  {
+   "ticker": "DIS",
+   "name": "Walt Disney",
+   "peer_group": "Consumer brands, autos & devices",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 110.4,
+   "house_rating": "Sell",
+   "house_upside": -0.16172989068025018,
+   "house_value": 92.54502006890039,
+   "house_range": [
+    43.41794557595136,
+    141.6720945618494
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.14655797101449264,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 43.42 to USD 141.67 (-61% to +28% versus today); blended upside -16%, rating Sell (low confidence).",
+    "Trades at 11.8x EV/EBITDA against a peer median of 13.4x (7 peers in Consumer brands, autos & devices).",
+    "Street: 33 analysts, consensus Strong Buy, average target +15% versus the current price; our view is more bearish.",
+    "The price implies 16.6% a year of growth, against 6.0% expected by analysts.",
+    "Industry (Entertainment, US-listed peers): quality, priced for it, score 51/100."
+   ]
+  },
+  {
+   "ticker": "PFE",
+   "name": "Pfizer",
+   "peer_group": "Pharma & consumer staples",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 30.03,
+   "house_rating": "Hold",
+   "house_upside": -0.062428253797846334,
+   "house_value": 28.155279538450674,
+   "house_range": [
+    5.661577162290362,
+    50.648981914610985
+   ],
+   "street_rating": "Hold",
+   "street_upside": -0.02564102564102566,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 5.66 to USD 50.65 (-81% to +69% versus today); blended upside -6%, rating Hold (low confidence).",
+    "Trades at 8.7x EV/EBITDA against a peer median of 14.7x (5 peers in Pharma & consumer staples).",
+    "Street: 28 analysts, consensus Hold, average target -3% versus the current price; our view is agree.",
+    "The price implies 14.5% a year of growth, against -1.4% expected by analysts.",
+    "Industry (Drugs (Pharmaceutical), US-listed peers): quality, priced for it, score 61/100."
+   ]
+  },
+  {
+   "ticker": "AZN",
+   "name": "AstraZeneca",
+   "peer_group": "Pharma & consumer staples",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 186.43,
+   "house_rating": "Sell",
+   "house_upside": -0.2500003151272924,
+   "house_value": 139.82244125081885,
+   "house_range": [
+    84.3356203924672,
+    195.30926210917056
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.1161293783189401,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 84.34 to USD 195.31 (-55% to +5% versus today); blended upside -25%, rating Sell (low confidence).",
+    "Trades at 14.7x EV/EBITDA against a peer median of 14.4x (5 peers in Pharma & consumer staples).",
+    "Street: 12 analysts, consensus Buy, average target +12% versus the current price; our view is more bearish.",
+    "The price implies 20.0% a year of growth, against 7.1% expected by analysts.",
+    "Industry (Drugs (Pharmaceutical), US-listed peers): quality, priced for it, score 61/100."
+   ]
+  },
+  {
+   "ticker": "NVS",
+   "name": "Novartis",
+   "peer_group": "Pharma & consumer staples",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 153.51,
+   "house_rating": "Sell",
+   "house_upside": -0.15331475014713825,
+   "house_value": 129.9746527049128,
+   "house_range": [
+    114.38789783940308,
+    145.56140757042252
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.007426226304475314,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 114.39 to USD 145.56 (-25% to -5% versus today); blended upside -15%, rating Sell (high confidence).",
+    "Trades at 14.4x EV/EBITDA against a peer median of 14.7x (5 peers in Pharma & consumer staples).",
+    "Street: 12 analysts, consensus Hold, average target +1% versus the current price; our view is more bearish.",
+    "The price implies 12.3% a year of growth, against 4.3% expected by analysts.",
+    "Industry (Drugs (Pharmaceutical), US-listed peers): quality, priced for it, score 61/100."
+   ]
+  },
+  {
+   "ticker": "NVO",
+   "name": "Novo Nordisk",
+   "peer_group": "Pharma & consumer staples",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 40.31,
+   "house_rating": "Hold",
+   "house_upside": 0.4740784667340856,
+   "house_value": 59.42010299405099,
+   "house_range": [
+    44.53084555260778,
+    74.30936043549421
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.12825601587695346,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 44.53 to USD 74.31 (+10% to +84% versus today); blended upside +47%, rating Hold (medium confidence).",
+    "Trades at 6.9x EV/EBITDA against a peer median of 14.7x (5 peers in Pharma & consumer staples).",
+    "Street: 14 analysts, consensus Hold, average target +13% versus the current price; our view is agree.",
+    "The price implies 3.9% a year of growth, against 0.6% expected by analysts.",
+    "Industry (Drugs (Pharmaceutical), US-listed peers): quality, priced for it, score 61/100."
+   ]
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "peer_group": "Pharma & consumer staples",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 95.67,
+   "house_rating": "Sell",
+   "house_upside": -0.528713457304614,
+   "house_value": 45.087983539667576,
+   "house_range": [
+    33.67728063967785,
+    56.49868643965729
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.021741402738580495,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 33.68 to USD 56.50 (-65% to -41% versus today); blended upside -53%, rating Sell (high confidence).",
+    "Trades at 24.7x EV/EBITDA against a peer median of 14.4x (5 peers in Pharma & consumer staples).",
+    "Street: 25 analysts, consensus Buy, average target +2% versus the current price; our view is more bearish.",
+    "The price implies 19.8% a year of growth, against 0.9% expected by analysts.",
+    "Industry (Beverage (Soft), US-listed peers): quality, priced for it, score 59/100."
+   ]
+  },
+  {
+   "ticker": "OR.PA",
+   "name": "L'Oreal",
+   "peer_group": "Pharma & consumer staples",
+   "currency": "EUR",
+   "unit": "per share",
+   "base_value": 373.95,
+   "house_rating": "Sell",
+   "house_upside": -0.4847022760404801,
+   "house_value": 192.69558387466245,
+   "house_range": [
+    129.82570302406478,
+    255.56546472526014
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.11881267549137586,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range EUR 129.83 to EUR 255.57 (-65% to -32% versus today); blended upside -48%, rating Sell (high confidence).",
+    "Trades at 22.6x EV/EBITDA against a peer median of 14.4x (5 peers in Pharma & consumer staples).",
+    "Street: 24 analysts, consensus Buy, average target +12% versus the current price; our view is more bearish.",
+    "The price implies 21.8% a year of growth, against 7.9% expected by analysts.",
+    "Industry (Household Products, US-listed peers): quality at a discount, score 63/100."
+   ]
+  },
+  {
+   "ticker": "XOM",
+   "name": "Exxon Mobil",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 170.59,
+   "house_rating": "Hold",
+   "house_upside": -0.3883214014648911,
+   "house_value": 104.34625212410424,
+   "house_range": [
+    78.3845356247267,
+    130.30796862348177
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.08048537428923153,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 78.38 to USD 130.31 (-54% to -24% versus today); blended upside -39%, rating Hold (high confidence).",
+    "Trades at 9.0x EV/EBITDA against a peer median of 6.1x (10 peers in Energy & materials).",
+    "Street: 26 analysts, consensus Buy, average target +8% versus the current price; our view is more bearish.",
+    "The price implies 9.7% a year of growth, against 14.4% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 233.21,
+   "house_rating": "Hold",
+   "house_upside": -0.39670128170749486,
+   "house_value": 140.69529409299514,
+   "house_range": [
+    87.0261120091638,
+    194.36447617682646
+   ],
+   "street_rating": "Buy",
+   "street_upside": -0.0030444663607906985,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 87.03 to USD 194.36 (-63% to -17% versus today); blended upside -40%, rating Hold (high confidence).",
+    "Trades at 7.7x EV/EBITDA against a peer median of 6.7x (10 peers in Energy & materials).",
+    "Street: 25 analysts, consensus Buy, average target -0% versus the current price; our view is more bearish.",
+    "The price implies 11.8% a year of growth, against 12.0% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "PBR",
+   "name": "Petrobras",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 22.5,
+   "house_rating": "Buy",
+   "house_upside": 0.522842896811979,
+   "house_value": 34.26396517826953,
+   "house_range": [
+    12.064620373363757,
+    56.46330998317531
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.0644444444444443,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 12.06 to USD 56.46 (-46% to +151% versus today); blended upside +52%, rating Buy (low confidence).",
+    "Trades at 3.0x EV/EBITDA against a peer median of 6.7x (10 peers in Energy & materials).",
+    "Street: 14 analysts, consensus Buy, average target +6% versus the current price; our view is agree.",
+    "The price implies 3.1% a year of growth, against 14.3% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "EC",
+   "name": "Ecopetrol",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 17.23,
+   "house_rating": "Buy",
+   "house_upside": 0.197915107317593,
+   "house_value": 20.64007729908213,
+   "house_range": [
+    12.413396677072999,
+    28.866757921091253
+   ],
+   "street_rating": "Sell",
+   "street_upside": -0.17005223447475326,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 12.41 to USD 28.87 (-28% to +68% versus today); blended upside +20%, rating Buy (low confidence).",
+    "Trades at 5.2x EV/EBITDA against a peer median of 7.4x (10 peers in Energy & materials).",
+    "Street: 11 analysts, consensus Sell, average target -17% versus the current price; our view is more bullish.",
+    "The price implies -0.6% a year of growth, against 0.3% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "SHEL",
+   "name": "Shell",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 108.18,
+   "house_rating": "Hold",
+   "house_upside": 0.09857163081859194,
+   "house_value": 118.84347902195529,
+   "house_range": [
+    92.96199596705539,
+    144.72496207685518
+   ],
+   "street_rating": "Buy",
+   "street_upside": -0.024218894435200644,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 92.96 to USD 144.72 (-14% to +34% versus today); blended upside +10%, rating Hold (low confidence).",
+    "Trades at 6.0x EV/EBITDA against a peer median of 7.4x (10 peers in Energy & materials).",
+    "Street: 16 analysts, consensus Buy, average target -2% versus the current price; our view is more bearish.",
+    "The price implies 0.1% a year of growth, against 11.0% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "TTE",
+   "name": "TotalEnergies",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 93.83,
+   "house_rating": "Buy",
+   "house_upside": 0.1836111109680978,
+   "house_value": 111.05823054213661,
+   "house_range": [
+    93.60638481796416,
+    128.51007626630908
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.06202707023340093,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 93.61 to USD 128.51 (-0% to +37% versus today); blended upside +18%, rating Buy (low confidence).",
+    "Trades at 6.1x EV/EBITDA against a peer median of 6.7x (10 peers in Energy & materials).",
+    "Street: 10 analysts, consensus Buy, average target +6% versus the current price; our view is agree.",
+    "The price implies -2.4% a year of growth, against 7.5% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "BP",
+   "name": "BP",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 51.32,
+   "house_rating": "Hold",
+   "house_upside": 0.12463353180767128,
+   "house_value": 57.71619285236969,
+   "house_range": [
+    36.109607500566185,
+    79.3227782041732
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.04208885424785658,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 36.11 to USD 79.32 (-30% to +55% versus today); blended upside +12%, rating Hold (low confidence).",
+    "Trades at 4.7x EV/EBITDA against a peer median of 6.7x (10 peers in Energy & materials).",
+    "Street: 19 analysts, consensus Buy, average target +4% versus the current price; our view is more bearish.",
+    "The price implies 5.5% a year of growth, against 6.6% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "2222.SR",
+   "name": "Saudi Aramco",
+   "peer_group": "Energy & materials",
+   "currency": "SAR",
+   "unit": "per share",
+   "base_value": 25.56,
+   "house_rating": "Hold",
+   "house_upside": -0.17945665367271782,
+   "house_value": 20.97308793212533,
+   "house_range": [
+    18.02525870226837,
+    23.920917161982295
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.18270735524256665,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range SAR 18.03 to SAR 23.92 (-29% to -6% versus today); blended upside -18%, rating Hold (high confidence).",
+    "Trades at 7.3x EV/EBITDA against a peer median of 6.1x (10 peers in Energy & materials).",
+    "Street: 18 analysts, consensus Buy, average target +18% versus the current price; our view is more bearish.",
+    "The price implies -1.7% a year of growth, against 9.4% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "0857.HK",
+   "name": "PetroChina",
+   "peer_group": "Energy & materials",
+   "currency": "HKD",
+   "unit": "per share",
+   "base_value": 9.41,
+   "house_rating": "Buy",
+   "house_upside": 0.28295744240235987,
+   "house_value": 12.072629533006205,
+   "house_range": [
+    8.179336913047107,
+    15.965922152965305
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.24654622741764087,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range HKD 8.18 to HKD 15.97 (-13% to +70% versus today); blended upside +28%, rating Buy (low confidence).",
+    "Trades at 4.7x EV/EBITDA against a peer median of 7.4x (10 peers in Energy & materials).",
+    "Street: 17 analysts, consensus Buy, average target +25% versus the current price; our view is agree.",
+    "The price implies 2.1% a year of growth, against 3.6% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "RELIANCE.NS",
+   "name": "Reliance Industries",
+   "peer_group": "Energy & materials",
+   "currency": "INR",
+   "unit": "per share",
+   "base_value": 1211.2,
+   "house_rating": "Sell",
+   "house_upside": -0.41530702566062333,
+   "house_value": 708.1801305198532,
+   "house_range": [
+    631.2559652471658,
+    785.1042957925403
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.3754953764861295,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range INR 631.26 to INR 785.10 (-48% to -35% versus today); blended upside -42%, rating Sell (high confidence).",
+    "Trades at 10.7x EV/EBITDA against a peer median of 6.1x (10 peers in Energy & materials).",
+    "Street: 25 analysts, consensus Strong Buy, average target +38% versus the current price; our view is more bearish.",
+    "The price implies 13.7% a year of growth, against 9.4% expected by analysts.",
+    "Industry (Oil/Gas (Integrated), US-listed peers): quality at a discount, score 58/100."
+   ]
+  },
+  {
+   "ticker": "BHP",
+   "name": "BHP Group",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 77.58,
+   "house_rating": "Hold",
+   "house_upside": -0.005281359286175097,
+   "house_value": 77.17027214657853,
+   "house_range": [
+    47.59606314432989,
+    106.74448114882718
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.004382572828048437,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 47.60 to USD 106.74 (-39% to +38% versus today); blended upside -1%, rating Hold (low confidence).",
+    "Trades at 7.4x EV/EBITDA against a peer median of 6.1x (10 peers in Energy & materials).",
+    "Street: 8 analysts, consensus Hold, average target +0% versus the current price; our view is agree.",
+    "The price implies 5.1% a year of growth, against -1.2% expected by analysts.",
+    "Industry (Metals & Mining, US-listed peers): quality at a discount, score 49/100."
+   ]
+  },
+  {
+   "ticker": "VALE",
+   "name": "Vale",
+   "peer_group": "Energy & materials",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 12.4,
+   "house_rating": "Sell",
+   "house_upside": -0.23207565371385008,
+   "house_value": 9.52226189394826,
+   "house_range": [
+    7.299250911493591,
+    11.745272876402929
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.3080645161290321,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 7.30 to USD 11.75 (-41% to -5% versus today); blended upside -23%, rating Sell (high confidence).",
+    "Trades at 4.6x EV/EBITDA against a peer median of 6.1x (10 peers in Energy & materials).",
+    "Street: 25 analysts, consensus Buy, average target +31% versus the current price; our view is more bearish.",
+    "The price implies 8.9% a year of growth, against 3.1% expected by analysts.",
+    "Industry (Metals & Mining, US-listed peers): quality at a discount, score 49/100."
+   ]
+  },
+  {
+   "ticker": "2010.SR",
+   "name": "SABIC",
+   "peer_group": "Energy & materials",
+   "currency": "SAR",
+   "unit": "per share",
+   "base_value": 48.3,
+   "house_rating": "Sell",
+   "house_upside": -0.5747822711217558,
+   "house_value": 20.53801630481919,
+   "house_range": [
+    17.115799774275978,
+    23.9602328353624
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.15631469979296075,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range SAR 17.12 to SAR 23.96 (-65% to -50% versus today); blended upside -57%, rating Sell (high confidence).",
+    "Trades at 9.6x EV/EBITDA against a peer median of 5.6x (10 peers in Energy & materials).",
+    "Street: 14 analysts, consensus Hold, average target +16% versus the current price; our view is more bearish.",
+    "The price implies 15.8% a year of growth, against 2.2% expected by analysts.",
+    "Industry (Chemical (Basic), US-listed peers): cheap for a reason, score 49/100."
+   ]
+  },
+  {
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 285.64,
+   "house_rating": "Sell",
+   "house_upside": -0.527943430324329,
+   "house_value": 134.83823856215866,
+   "house_range": [
+    116.56952459383614,
+    153.10695253048118
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.32649488867105436,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 116.57 to USD 153.11 (-59% to -46% versus today); blended upside -53%, rating Sell (high confidence).",
+    "Trades at 30.4x EV/EBITDA against a peer median of 13.1x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 23 analysts, consensus Strong Buy, average target +33% versus the current price; our view is more bearish.",
+    "The price implies 22.7% a year of growth, against 15.9% expected by analysts.",
+    "Industry (Aerospace/Defense, US-listed peers): quality, priced for it, score 43/100."
+   ]
+  },
+  {
+   "ticker": "SIE.DE",
+   "name": "Siemens",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "EUR",
+   "unit": "per share",
+   "base_value": 263.35,
+   "house_rating": "Sell",
+   "house_upside": -0.363898753693382,
+   "house_value": 167.51726321484787,
+   "house_range": [
+    144.07341067344268,
+    190.961115756253
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.15883804822479575,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range EUR 144.07 to EUR 190.96 (-45% to -27% versus today); blended upside -36%, rating Sell (high confidence).",
+    "Trades at 17.8x EV/EBITDA against a peer median of 13.1x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 25 analysts, consensus Buy, average target +16% versus the current price; our view is more bearish.",
+    "The price implies 14.3% a year of growth, against 8.2% expected by analysts.",
+    "Industry (Electrical Equipment, US-listed peers): quality, priced for it, score 38/100."
+   ]
+  },
+  {
+   "ticker": "AIR.PA",
+   "name": "Airbus",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "EUR",
+   "unit": "per share",
+   "base_value": 192.46,
+   "house_rating": "Sell",
+   "house_upside": -0.3749188216276616,
+   "house_value": 120.30312358954026,
+   "house_range": [
+    97.06508770138873,
+    143.5411594776918
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.19775537774082919,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range EUR 97.07 to EUR 143.54 (-50% to -25% versus today); blended upside -37%, rating Sell (high confidence).",
+    "Trades at 17.3x EV/EBITDA against a peer median of 13.3x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 24 analysts, consensus Buy, average target +20% versus the current price; our view is more bearish.",
+    "The price implies 18.9% a year of growth, against 11.0% expected by analysts.",
+    "Industry (Aerospace/Defense, US-listed peers): quality, priced for it, score 43/100."
+   ]
+  },
+  {
+   "ticker": "AMX",
+   "name": "America Movil",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 24.29,
+   "house_rating": "Hold",
+   "house_upside": 0.2779632504377805,
+   "house_value": 31.041727353133687,
+   "house_range": [
+    20.51103851772591,
+    41.57241618854147
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.2079044874433924,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 20.51 to USD 41.57 (-16% to +71% versus today); blended upside +28%, rating Hold (low confidence).",
+    "Trades at 6.1x EV/EBITDA against a peer median of 17.5x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 15 analysts, consensus Buy, average target +21% versus the current price; our view is more bearish.",
+    "The price implies 8.7% a year of growth, against 4.5% expected by analysts.",
+    "Industry (Telecom (Wireless), US-listed peers): quality at a discount, score 55/100."
+   ]
+  },
+  {
+   "ticker": "7010.SR",
+   "name": "Saudi Telecom (stc)",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "SAR",
+   "unit": "per share",
+   "base_value": 42.12,
+   "house_rating": "Hold",
+   "house_upside": 0.19875028210564277,
+   "house_value": 50.491361882289674,
+   "house_range": [
+    32.76085294274811,
+    68.22187082183123
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.14292497625830958,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range SAR 32.76 to SAR 68.22 (-22% to +62% versus today); blended upside +20%, rating Hold (low confidence).",
+    "Trades at 8.9x EV/EBITDA against a peer median of 17.5x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 18 analysts, consensus Buy, average target +14% versus the current price; our view is more bearish.",
+    "The price implies 7.3% a year of growth, against 4.9% expected by analysts.",
+    "Industry (Telecom. Services, US-listed peers): quality at a discount, score 74/100."
+   ]
+  },
+  {
+   "ticker": "EAND.AE",
+   "name": "e& (Emirates Telecommunications)",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "AED",
+   "unit": "per share",
+   "base_value": 21.38,
+   "house_rating": "Buy",
+   "house_upside": 0.4984521676692232,
+   "house_value": 32.03690734476799,
+   "house_range": [
+    32.03690734476799,
+    32.03690734476799
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.0715622076707203,
+   "methods": 7,
+   "slides": 8,
+   "key_messages": [
+    "House value AED 32.04 (+50% versus today); blended upside +50%, rating Buy (medium confidence).",
+    "Trades at 6.8x EV/EBITDA against a peer median of 17.5x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 17 analysts, consensus Buy, average target +7% versus the current price; our view is agree.",
+    "Industry (Telecom. Services, US-listed peers): quality at a discount, score 74/100."
+   ]
+  },
+  {
+   "ticker": "2082.SR",
+   "name": "ACWA Power",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "SAR",
+   "unit": "per share",
+   "base_value": 150.0,
+   "house_rating": "Sell",
+   "house_upside": -0.7281342514640978,
+   "house_value": 40.77986228038532,
+   "house_range": [
+    24.99762970002663,
+    56.56209486074404
+   ],
+   "street_rating": "Sell",
+   "street_upside": -0.053333333333333344,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range SAR 25.00 to SAR 56.56 (-83% to -62% versus today); blended upside -73%, rating Sell (high confidence).",
+    "Trades at 52.2x EV/EBITDA against a peer median of 13.1x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 8 analysts, consensus Sell, average target -5% versus the current price; our view is agree.",
+    "The price implies 24.9% a year of growth, against 18.7% expected by analysts.",
+    "Industry (Power, US-listed peers): quality at a discount, score 49/100."
+   ]
+  },
+  {
+   "ticker": "EMAAR.AE",
+   "name": "Emaar Properties",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "AED",
+   "unit": "per share",
+   "base_value": 11.26,
+   "house_rating": "Buy",
+   "house_upside": 4.13130322746451,
+   "house_value": 57.77847434125039,
+   "house_range": [
+    42.364197936357904,
+    73.19275074614286
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.43960923623445836,
+   "methods": 8,
+   "slides": 9,
+   "key_messages": [
+    "House value range AED 42.36 to AED 73.19 (+276% to +550% versus today); blended upside +413%, rating Buy (medium confidence).",
+    "Trades at 3.5x EV/EBITDA against a peer median of 17.5x (8 peers in Industrials, telecom & infrastructure).",
+    "Street: 16 analysts, consensus Strong Buy, average target +44% versus the current price; our view is agree.",
+    "Industry (Real Estate (Development), US-listed peers): quality at a discount, score 61/100."
+   ]
+  },
+  {
+   "ticker": "IHC.AE",
+   "name": "International Holding Company",
+   "peer_group": "Industrials, telecom & infrastructure",
+   "currency": "AED",
+   "unit": "equity value, bn",
+   "base_value": 785.02,
+   "house_rating": "Sell",
+   "house_upside": -0.5703139328958444,
+   "house_value": 337.3121563981042,
+   "house_range": [
+    337.3121563981042,
+    337.3121563981042
+   ],
+   "street_rating": null,
+   "street_upside": null,
+   "methods": 5,
+   "slides": 8,
+   "key_messages": [
+    "House value AED 337bn (-57% versus today); blended upside -57%, rating Sell (medium confidence).",
+    "Trades at 31.7x EV/EBITDA against a peer median of 13.1x (8 peers in Industrials, telecom & infrastructure).",
+    "Industry (Diversified, US-listed peers): quality at a discount, score 52/100."
+   ]
+  },
+  {
+   "ticker": "AXP",
+   "name": "American Express",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 313.22,
+   "house_rating": "Sell",
+   "house_upside": -0.2807007958654411,
+   "house_value": 225.29889671902657,
+   "house_range": [
+    206.8474947654867,
+    243.75029867256643
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.17719175020752176,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 206.85 to USD 243.75 (-34% to -22% versus today); blended upside -28%, rating Sell (high confidence).",
+    "Trades at 6.0x P/B against a peer median of 2.5x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 30 analysts, consensus Buy, average target +18% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "NU",
+   "name": "Nu Holdings",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 11.27,
+   "house_rating": "Sell",
+   "house_upside": -0.3862288631566093,
+   "house_value": 6.9172007122250125,
+   "house_range": [
+    4.5884014244500255,
+    9.246
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.5643300798580302,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 4.59 to USD 9.25 (-59% to -18% versus today); blended upside -39%, rating Sell (high confidence).",
+    "Trades at 5.5x P/B against a peer median of 2.5x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 23 analysts, consensus Buy, average target +56% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 894.55,
+   "house_rating": "Sell",
+   "house_upside": -0.15739481076433515,
+   "house_value": 753.752472030764,
+   "house_range": [
+    505.4597393609972,
+    1002.0452047005307
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.15253479403051817,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 505.46 to USD 1,002 (-43% to +12% versus today); blended upside -16%, rating Sell (low confidence).",
+    "Trades at 2.5x P/B against a peer median of 2.6x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 26 analysts, consensus Buy, average target +15% versus the current price; our view is more bearish.",
+    "Industry (Brokerage & Investment Banking, US-listed peers): quality, priced for it, score 47/100."
+   ]
+  },
+  {
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 184.13,
+   "house_rating": "Sell",
+   "house_upside": -0.26944648918983166,
+   "house_value": 134.5168179454763,
+   "house_range": [
+    93.32421515924526,
+    175.70942073170733
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.15825775267474085,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 93.32 to USD 175.71 (-49% to -5% versus today); blended upside -27%, rating Sell (high confidence).",
+    "Trades at 2.7x P/B against a peer median of 2.5x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 25 analysts, consensus Buy, average target +16% versus the current price; our view is more bearish.",
+    "Industry (Brokerage & Investment Banking, US-listed peers): quality, priced for it, score 47/100."
+   ]
+  },
+  {
+   "ticker": "BRK-A",
+   "name": "Berkshire Hathaway",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 499.86,
+   "house_rating": "Hold",
+   "house_upside": -0.04152733064011427,
+   "house_value": 479.1021485062325,
+   "house_range": [
+    406.22884858197176,
+    551.9754484304932
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.19433441363581805,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 406.23 to USD 551.98 (-19% to +10% versus today); blended upside -4%, rating Hold (low confidence).",
+    "Trades at 1.5x P/B against a peer median of 2.6x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 1 analysts, consensus Strong Buy, average target +19% versus the current price; our view is more bearish.",
+    "Industry (Insurance (Prop/Cas.), US-listed peers): quality, priced for it, score 65/100."
+   ]
+  },
+  {
+   "ticker": "ALV.DE",
+   "name": "Allianz",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "EUR",
+   "unit": "per share",
+   "base_value": 433.9,
+   "house_rating": "Hold",
+   "house_upside": -0.14244502403760334,
+   "house_value": 372.0931040700839,
+   "house_range": [
+    321.2095647835245,
+    422.9766433566433
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.03081355150956444,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range EUR 321.21 to EUR 422.98 (-26% to -3% versus today); blended upside -14%, rating Hold (high confidence).",
+    "Trades at 2.5x P/B against a peer median of 2.6x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 17 analysts, consensus Hold, average target +3% versus the current price; our view is agree.",
+    "Industry (Insurance (General), US-listed peers): quality, priced for it, score 54/100."
+   ]
+  },
+  {
+   "ticker": "9984.T",
+   "name": "SoftBank Group",
+   "peer_group": "Capital markets, insurance & holding cos.",
+   "currency": "JPY",
+   "unit": "per share",
+   "base_value": 6701.0,
+   "house_rating": "Buy",
+   "house_upside": 1.3022768474742743,
+   "house_value": 15427.557154925113,
+   "house_range": [
+    13179.656761931132,
+    17675.457547919093
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.1565437994329204,
+   "methods": 6,
+   "slides": 9,
+   "key_messages": [
+    "House value range JPY 13,180 to JPY 17,675 (+97% to +164% versus today); blended upside +130%, rating Buy (medium confidence).",
+    "Trades at 1.1x P/B against a peer median of 2.6x (6 peers in Capital markets, insurance & holding cos.).",
+    "Street: 19 analysts, consensus Buy, average target +16% versus the current price; our view is agree.",
+    "Industry (Investments & Asset Management, US-listed peers): quality, priced for it, score 44/100."
+   ]
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 334.04,
+   "house_rating": "Sell",
+   "house_upside": -0.27010271545533415,
+   "house_value": 243.8148889293002,
+   "house_range": [
+    236.92409847936278,
+    250.7056793792376
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.11441743503771984,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 236.92 to USD 250.71 (-29% to -25% versus today); blended upside -27%, rating Sell (high confidence).",
+    "Trades at 2.6x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 26 analysts, consensus Buy, average target +11% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "C",
+   "name": "Citigroup",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 122.51,
+   "house_rating": "Hold",
+   "house_upside": -0.11254974683046304,
+   "house_value": 108.72153051579998,
+   "house_range": [
+    86.04020316357962,
+    131.40285786802033
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.2301852909966533,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 86.04 to USD 131.40 (-30% to +7% versus today); blended upside -11%, rating Hold (low confidence).",
+    "Trades at 1.0x P/B against a peer median of 1.4x (10 peers in Banks).",
+    "Street: 23 analysts, consensus Buy, average target +23% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "WFC",
+   "name": "Wells Fargo",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 82.42,
+   "house_rating": "Hold",
+   "house_upside": -0.15275195353130666,
+   "house_value": 69.8301839899497,
+   "house_range": [
+    69.12878177037688,
+    70.53158620952254
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.18272264013588946,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 69.13 to USD 70.53 (-16% to -14% versus today); blended upside -15%, rating Hold (high confidence).",
+    "Trades at 1.5x P/B against a peer median of 1.3x (10 peers in Banks).",
+    "Street: 27 analysts, consensus Buy, average target +18% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "BAC",
+   "name": "Bank of America",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 50.52,
+   "house_rating": "Hold",
+   "house_upside": -0.0817874911899446,
+   "house_value": 46.388095945084004,
+   "house_range": [
+    44.060477604453716,
+    48.715714285714284
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.24604117181314322,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 44.06 to USD 48.72 (-13% to -4% versus today); blended upside -8%, rating Hold (high confidence).",
+    "Trades at 1.3x P/B against a peer median of 1.2x (10 peers in Banks).",
+    "Street: 25 analysts, consensus Strong Buy, average target +25% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "CIB",
+   "name": "Grupo Cibest (Bancolombia)",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 94.22,
+   "house_rating": "Sell",
+   "house_upside": -0.4382368766018177,
+   "house_value": 52.92932148657674,
+   "house_range": [
+    31.773164216019673,
+    74.0854787571338
+   ],
+   "street_rating": "Hold",
+   "street_upside": -0.1182339206113352,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 31.77 to USD 74.09 (-66% to -21% versus today); blended upside -44%, rating Sell (high confidence).",
+    "Trades at 2.1x P/B against a peer median of 1.6x (10 peers in Banks).",
+    "Street: 11 analysts, consensus Hold, average target -12% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "AVAL",
+   "name": "Grupo Aval",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 5.39,
+   "house_rating": "Hold",
+   "house_upside": -0.07891405088235076,
+   "house_value": 4.964653265744129,
+   "house_range": [
+    3.3533732805611876,
+    6.57593325092707
+   ],
+   "street_rating": "Hold",
+   "street_upside": -0.09090909090909083,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 3.35 to USD 6.58 (-38% to +22% versus today); blended upside -8%, rating Hold (low confidence).",
+    "Trades at 0.6x P/B against a peer median of 1.3x (10 peers in Banks).",
+    "Street: 3 analysts, consensus Hold, average target -9% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "HSBC",
+   "name": "HSBC",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 90.68,
+   "house_rating": "Sell",
+   "house_upside": -0.1846318254155223,
+   "house_value": 73.93758607132044,
+   "house_range": [
+    71.16787654515662,
+    76.70729559748428
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.16982796647551823,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 71.17 to USD 76.71 (-22% to -15% versus today); blended upside -18%, rating Sell (high confidence).",
+    "Trades at 1.6x P/B against a peer median of 1.3x (10 peers in Banks).",
+    "Street: 3 analysts, consensus Hold, average target +17% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "SAN",
+   "name": "Banco Santander",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 13.13,
+   "house_rating": "Hold",
+   "house_upside": 0.029422300287709535,
+   "house_value": 13.516314802777629,
+   "house_range": [
+    11.516024460141379,
+    15.516605145413875
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.1264280274181262,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 11.52 to USD 15.52 (-12% to +18% versus today); blended upside +3%, rating Hold (low confidence).",
+    "Trades at 1.3x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 3 analysts, consensus Hold, average target +13% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "BBVA",
+   "name": "BBVA",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 25.33,
+   "house_rating": "Hold",
+   "house_upside": -0.11494447839194155,
+   "house_value": 22.41845636233212,
+   "house_range": [
+    20.16107445201395,
+    24.67583827265029
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.08685353335965273,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 20.16 to USD 24.68 (-20% to -3% versus today); blended upside -11%, rating Hold (high confidence).",
+    "Trades at 1.9x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 3 analysts, consensus Hold, average target +9% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "1180.SR",
+   "name": "Saudi National Bank",
+   "peer_group": "Banks",
+   "currency": "SAR",
+   "unit": "per share",
+   "base_value": 37.1,
+   "house_rating": "Buy",
+   "house_upside": 0.18457538249383587,
+   "house_value": 43.94774669052131,
+   "house_range": [
+    40.00240995971211,
+    47.893083421330516
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.3008086253369271,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range SAR 40.00 to SAR 47.89 (+8% to +29% versus today); blended upside +18%, rating Buy (high confidence).",
+    "Trades at 1.1x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 17 analysts, consensus Buy, average target +30% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "EMIRATESNBD.AE",
+   "name": "Emirates NBD",
+   "peer_group": "Banks",
+   "currency": "AED",
+   "unit": "per share",
+   "base_value": 30.28,
+   "house_rating": "Buy",
+   "house_upside": 0.3049591128527217,
+   "house_value": 39.51416193718041,
+   "house_range": [
+    37.12080387436083,
+    41.90752
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.11756935270805813,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range AED 37.12 to AED 41.91 (+23% to +38% versus today); blended upside +30%, rating Buy (high confidence).",
+    "Trades at 1.2x P/B against a peer median of 1.7x (10 peers in Banks).",
+    "Street: 17 analysts, consensus Buy, average target +12% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "FAB.AE",
+   "name": "First Abu Dhabi Bank",
+   "peer_group": "Banks",
+   "currency": "AED",
+   "unit": "per share",
+   "base_value": 18.54,
+   "house_rating": "Buy",
+   "house_upside": 0.21905274488697524,
+   "house_value": 22.60123789020452,
+   "house_range": [
+    22.60123789020452,
+    22.60123789020452
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.15695792880258908,
+   "methods": 6,
+   "slides": 8,
+   "key_messages": [
+    "House value AED 22.60 (+22% versus today); blended upside +22%, rating Buy (medium confidence).",
+    "Trades at 1.4x P/B against a peer median of 1.6x (10 peers in Banks).",
+    "Street: 17 analysts, consensus Buy, average target +16% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "QNBK.QA",
+   "name": "Qatar National Bank",
+   "peer_group": "Banks",
+   "currency": "QAR",
+   "unit": "per share",
+   "base_value": 17.95,
+   "house_rating": "Buy",
+   "house_upside": 0.18155494487482904,
+   "house_value": 21.20891126050318,
+   "house_range": [
+    19.516098383075324,
+    22.901724137931037
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.12144846796657371,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range QAR 19.52 to QAR 22.90 (+9% to +28% versus today); blended upside +18%, rating Buy (high confidence).",
+    "Trades at 1.2x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 11 analysts, consensus Strong Buy, average target +12% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "1120.SR",
+   "name": "Al Rajhi Bank",
+   "peer_group": "Banks",
+   "currency": "SAR",
+   "unit": "per share",
+   "base_value": 61.0,
+   "house_rating": "Sell",
+   "house_upside": -0.2960301688271423,
+   "house_value": 42.94215970154432,
+   "house_range": [
+    39.20502252808865,
+    46.67929687499999
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.20999999999999996,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range SAR 39.21 to SAR 46.68 (-36% to -23% versus today); blended upside -30%, rating Sell (high confidence).",
+    "Trades at 2.3x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 18 analysts, consensus Buy, average target +21% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "MUFG",
+   "name": "Mitsubishi UFJ Financial",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 21.41,
+   "house_rating": "Sell",
+   "house_upside": -0.3455209757390512,
+   "house_value": 14.012395909426914,
+   "house_range": [
+    12.645436615233919,
+    15.379355203619907
+   ],
+   "street_rating": "Hold",
+   "street_upside": 0.04016814572629612,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 12.65 to USD 15.38 (-41% to -28% versus today); blended upside -35%, rating Sell (high confidence).",
+    "Trades at 1.7x P/B against a peer median of 1.2x (10 peers in Banks).",
+    "Street: 2 analysts, consensus Hold, average target +4% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "1398.HK",
+   "name": "ICBC",
+   "peer_group": "Banks",
+   "currency": "HKD",
+   "unit": "per share",
+   "base_value": 7.52,
+   "house_rating": "Buy",
+   "house_upside": 0.5889617332065875,
+   "house_value": 11.948992233713538,
+   "house_range": [
+    10.08013065716269,
+    13.817853810264385
+   ],
+   "street_rating": "Strong Buy",
+   "street_upside": 0.11835106382978733,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range HKD 10.08 to HKD 13.82 (+34% to +84% versus today); blended upside +59%, rating Buy (high confidence).",
+    "Trades at 0.7x P/B against a peer median of 1.3x (10 peers in Banks).",
+    "Street: 15 analysts, consensus Strong Buy, average target +12% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "D05.SI",
+   "name": "DBS Group",
+   "peer_group": "Banks",
+   "currency": "SGD",
+   "unit": "per share",
+   "base_value": 77.34,
+   "house_rating": "Sell",
+   "house_upside": -0.38669633115214275,
+   "house_value": 47.43290574869328,
+   "house_range": [
+    42.58264755480607,
+    52.283163942580494
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.010343935867597631,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range SGD 42.58 to SGD 52.28 (-45% to -32% versus today); blended upside -39%, rating Sell (high confidence).",
+    "Trades at 3.0x P/B against a peer median of 1.5x (10 peers in Banks).",
+    "Street: 17 analysts, consensus Buy, average target +1% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "CBA.AX",
+   "name": "Commonwealth Bank of Australia",
+   "peer_group": "Banks",
+   "currency": "AUD",
+   "unit": "per share",
+   "base_value": 162.02,
+   "house_rating": "Sell",
+   "house_upside": -0.5878350989710024,
+   "house_value": 66.7789572647182,
+   "house_range": [
+    63.941226337448555,
+    69.61668819198783
+   ],
+   "street_rating": "Strong Sell",
+   "street_upside": -0.22509566720158014,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range AUD 63.94 to AUD 69.62 (-61% to -57% versus today); blended upside -59%, rating Sell (high confidence).",
+    "Trades at 3.5x P/B against a peer median of 1.3x (10 peers in Banks).",
+    "Street: 14 analysts, consensus Strong Sell, average target -23% versus the current price; our view is agree.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  },
+  {
+   "ticker": "HDB",
+   "name": "HDFC Bank",
+   "peer_group": "Banks",
+   "currency": "USD",
+   "unit": "per share",
+   "base_value": 22.09,
+   "house_rating": "Sell",
+   "house_upside": -0.3427754781024422,
+   "house_value": 14.518089688717053,
+   "house_range": [
+    11.310210548453483,
+    17.72596882898062
+   ],
+   "street_rating": "Buy",
+   "street_upside": 0.37166138524219106,
+   "methods": 7,
+   "slides": 9,
+   "key_messages": [
+    "House value range USD 11.31 to USD 17.73 (-49% to -20% versus today); blended upside -34%, rating Sell (high confidence).",
+    "Trades at 1.7x P/B against a peer median of 1.2x (10 peers in Banks).",
+    "Street: 4 analysts, consensus Buy, average target +37% versus the current price; our view is more bearish.",
+    "Industry (Bank (Money Center), US-listed peers): quality at a discount, score 57/100."
+   ]
+  }
+ ]
+}

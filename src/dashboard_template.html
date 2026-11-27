@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pitch Book Generator</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root{--navy:#1E2761;--gold:#C9A227;--ink:#1F2430;--muted:#5B6475;--line:#E3E7EE;--ice:#EEF2FA;--bg:#F7F8FB}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Calibri,"Segoe UI",Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:22px 32px}header h1{margin:0;font-family:Cambria,Georgia,serif;font-size:28px}
+header p{margin:6px 0 0;color:#CADCFC;font-size:14px}
+.bar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;padding:16px 32px;background:#fff;border-bottom:1px solid var(--line)}
+select,button{font:inherit;padding:7px 10px;border:1px solid #C9CFDA;border-radius:6px;background:#fff}
+button{background:var(--navy);color:#fff;border:none;cursor:pointer}button:hover{opacity:.9}
+.wrap{padding:20px 32px;display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
+.k{grid-column:span 3}.k .v{font-family:Cambria,Georgia,serif;font-size:28px;font-weight:700;color:var(--navy)}.k .s{color:var(--muted);font-size:13px;margin-top:4px}
+.w8{grid-column:span 8}.w4{grid-column:span 4}.w6{grid-column:span 6}.w12{grid-column:span 12}
+h2{font-family:Cambria,Georgia,serif;color:var(--navy);font-size:19px;margin:0 0 10px}
+ul{margin:6px 0 0 18px;padding:0}li{margin:0 0 7px;line-height:1.35}
+table{border-collapse:collapse;width:100%;font-size:13px}th{background:var(--navy);color:#fff;text-align:right;padding:6px 8px}
+th:first-child,td:first-child{text-align:left}td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right}
+tr.me td{background:var(--ice);font-weight:700}tr.med td{font-weight:700}
+.m{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px}.m label{cursor:pointer}
+.cmd{font-family:Consolas,monospace;background:#0F1430;color:#E8ECF8;padding:10px 12px;border-radius:6px;font-size:13px;overflow:auto}
+a{color:var(--navy)}.note{color:var(--muted);font-size:12px}
+@media(max-width:900px){.k,.w8,.w4,.w6{grid-column:span 12}}
+</style>
+</head>
+<body>
+<header><h1>Pitch Book Generator</h1>
+<p>85 companies. Each pitch book is built from my valuation models (DCF, trading comps, precedent deals, equity research, industry tear sheets) plus LLM-written copy that is checked so it never adds a number.</p></header>
+<div class="bar">
+ <label>Peer group <select id="grp"></select></label>
+ <label>Company <select id="sel"></select></label>
+ <button id="dl">Download pitch book (.pptx)</button>
+ <a id="pdf" target="_blank" rel="noopener">PDF version</a>
+ <span class="note" id="asof"></span>
+</div>
+<div class="wrap">
+ <div class="card k"><div class="v" id="k1"></div><div class="s" id="k1s"></div></div>
+ <div class="card k"><div class="v" id="k2"></div><div class="s" id="k2s"></div></div>
+ <div class="card k"><div class="v" id="k3"></div><div class="s" id="k3s"></div></div>
+ <div class="card k"><div class="v" id="k4"></div><div class="s" id="k4s"></div></div>
+ <div class="card w8"><h2>Football field</h2>
+  <div class="m" id="meth"></div>
+  <div id="ff" style="height:420px"></div>
+  <p class="note">Tick methods to build your own blend: the equal-weighted average of the selected mid-points, rated with the house Buy / Hold / Sell rule. The house view itself weights the DCF and the comps block 50/50, so the two can differ.</p></div>
+ <div class="card w4"><h2>Executive summary</h2><p id="biz"></p><ul id="msg"></ul></div>
+ <div class="card w6"><h2>Strengths and risks</h2><ul id="str"></ul><ul id="risk" style="margin-top:12px"></ul>
+  <p class="note">Business description, strengths and risks: written with Claude (Anthropic), passed through the number guard.</p></div>
+ <div class="card w6"><h2>Trading comparables</h2><div id="comps"></div></div>
+ <div class="card w12"><h2>Generate it yourself</h2>
+  <div class="cmd" id="cmd"></div>
+  <p class="note">--llm cache uses the stored narratives, --llm api calls the Anthropic API live (needs ANTHROPIC_API_KEY), --llm template uses no LLM. The numbers are identical in all three modes.</p></div>
+</div>
+<script>
+const D=__DATA__;const R=D.rows;const $=id=>document.getElementById(id);
+const pc=(x,d=0)=>x==null?"n/a":(x>=0?"+":"")+(x*100).toFixed(d)+"%";
+const mx=x=>x==null||x<=0||x>=100?"n/m":x.toFixed(1)+"x";
+const NM={ev_ebitda:"EV/EBITDA",ev_sales:"EV/Sales",pe:"P/E",fwd_pe:"Fwd P/E",pb:"P/B"};
+const RC={Buy:"#1E7F5C",Hold:"#C98500",Sell:"#B3412E"};
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function fv(r,v){return v==null?"n/a":r.unit==="per share"?`${r.cur} ${v>=1000?v.toLocaleString(undefined,{maximumFractionDigits:0}):v.toFixed(2)}`:`${r.cur} ${v.toLocaleString(undefined,{maximumFractionDigits:0})}bn`}
+function rate(u,g){if(u>=0.15&&(g==null||g<=0))return"Buy";if(u<=-0.15&&g!=null&&g>0)return"Sell";if(u<=-0.30&&g==null)return"Sell";return"Hold"}
+const groups=[...new Set(R.map(r=>r.g))].sort();
+$("grp").innerHTML=`<option value="">All (${R.length})</option>`+groups.map(g=>`<option>${esc(g)}</option>`).join("");
+$("asof").textContent=`Market data ${D.as_of.market}; consensus ${D.as_of.consensus}`;
+let cur=R.find(r=>r.t===D.featured),sel={};
+function fill(){const g=$("grp").value;const rs=R.filter(r=>!g||r.g===g);$("sel").innerHTML=rs.map(r=>`<option value="${r.t}">${esc(r.n)} (${r.t})</option>`).join("");
+ if(!rs.includes(cur))cur=rs[0];$("sel").value=cur.t;load()}
+function load(){sel={};cur.r.forEach(x=>sel[x.key]=(x.key==="dcf"||x.key.startsWith("comps_")));draw()}
+function draw(){const r=cur,h=r.h;
+ $("k1").textContent=h.rating;$("k1").style.color=RC[h.rating];$("k1s").textContent=`House rating, ${h.confidence.toLowerCase()} confidence; street ${r.s.rating||"no coverage"}`;
+ $("k2").textContent=fv(r,r.base*(1+h.upside));$("k2s").textContent=`House value (${r.unit}), ${pc(h.upside)} vs. ${fv(r,r.base)} today`;
+ const on=r.r.filter(x=>sel[x.key]);const cu=on.length?on.reduce((a,x)=>a+x.mid,0)/on.length:null;const cr=cu==null?"n/a":rate(cu,r.gap);
+ $("k3").textContent=cu==null?"n/a":fv(r,r.base*(1+cu));$("k3").style.color=RC[cr]||"#1E2761";$("k3s").textContent=`Your blend of ${on.length} method${on.length===1?"":"s"}: ${pc(cu)}, ${cr}`;
+ $("k4").textContent=r.s.upside==null?"n/a":pc(r.s.upside);$("k4s").textContent=r.s.analysts?`Street average target, ${r.s.analysts} analysts`:"No analyst coverage";
+ $("meth").innerHTML=r.r.map(x=>`<label><input type="checkbox" data-k="${x.key}" ${sel[x.key]?"checked":""}> ${esc(x.label)}</label>`).join("");
+ document.querySelectorAll("#meth input").forEach(i=>i.onchange=e=>{sel[e.target.dataset.k]=e.target.checked;draw()});
+ const rr=[...r.r].reverse();
+ Plotly.react("ff",[{type:"bar",orientation:"h",y:rr.map(x=>x.label),base:rr.map(x=>r.base*(1+x.low)),x:rr.map(x=>r.base*(x.high-x.low)),
+  marker:{color:rr.map(x=>x.key==="street"?"#C9A227":x.key==="dcf"?"#1E2761":"#4A5A8C"),opacity:rr.map(x=>sel[x.key]?1:0.35)},
+  customdata:rr.map(x=>[fv(r,r.base*(1+x.low)),fv(r,r.base*(1+x.high))]),hovertemplate:"%{y}<br>%{customdata[0]} to %{customdata[1]}<extra></extra>"}],
+  {margin:{l:220,r:20,t:10,b:40},paper_bgcolor:"#fff",plot_bgcolor:"#fff",font:{family:"Calibri, Arial",size:12,color:"#5B6475"},
+   xaxis:{gridcolor:"#E3E7EE",title:`${r.cur}, ${r.unit}`},bargap:.35,
+   shapes:[{type:"line",x0:r.base,x1:r.base,y0:-0.5,y1:rr.length-0.5,line:{color:"#B3412E",width:3}}].concat(cu==null?[]:[{type:"line",x0:r.base*(1+cu),x1:r.base*(1+cu),y0:-0.5,y1:rr.length-0.5,line:{color:"#1E7F5C",width:2,dash:"dash"}}]),
+   annotations:[{x:r.base,y:rr.length-0.5,text:"Current",showarrow:false,yanchor:"bottom",font:{color:"#B3412E"}}]},{displayModeBar:false,responsive:true});
+ $("biz").textContent=r.biz;$("msg").innerHTML=r.msg.map(m=>`<li>${esc(m)}</li>`).join("");
+ $("str").innerHTML=r.str.map(m=>`<li><b>Strength:</b> ${esc(m)}</li>`).join("");$("risk").innerHTML=r.risk.map(m=>`<li><b>Risk:</b> ${esc(m)}</li>`).join("");
+ $("comps").innerHTML=`<table><tr><th>Company</th>${r.keys.map(k=>`<th>${NM[k]}</th>`).join("")}</tr><tr class="me"><td>${esc(r.n)}</td>${r.keys.map(k=>`<td>${mx(r.own[k])}</td>`).join("")}</tr>${r.peers.map(p=>`<tr><td>${esc(p.n)}</td>${r.keys.map(k=>`<td>${mx(p[k])}</td>`).join("")}</tr>`).join("")}<tr class="med"><td>Peer median</td>${r.keys.map(k=>`<td>${mx(r.med[k])}</td>`).join("")}</tr></table>`;
+ $("cmd").textContent=`cd src && python deck.py ${r.t} --llm cache   # writes decks/${r.slug}_Pitch_Book.pptx (${r.slides} slides)`;
+ $("pdf").href=`pdf/${r.slug}_Pitch_Book.pdf`;$("dl").onclick=()=>{window.location.href=`decks/${r.slug}_Pitch_Book.pptx`}}
+$("grp").onchange=fill;$("sel").onchange=e=>{cur=R.find(r=>r.t===e.target.value);load()};
+fill();
+</script>
+</body>
+</html>
